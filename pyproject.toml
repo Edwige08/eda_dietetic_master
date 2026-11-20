@@ -1,0 +1,27 @@
+[project]
+name = "eda-dietetic-master"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "faker>=40.54.0",
+    "matplotlib>=3.11.2",
+    "nbformat>=5.11.1",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "mypy>=2.4.1",
+    "pandas-stubs>=3.1.0.261029",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
+
+[tool.pytest.ini_options]
+# Permet aux tests d'importer `src.…` depuis la racine du projet.
+pythonpath = ["."]

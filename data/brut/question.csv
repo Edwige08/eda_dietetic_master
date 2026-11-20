@@ -1,0 +1,821 @@
+id,enonce,ordre,contenu_id
+1,Que faut-il retenir concernant les additifs alimentaires ?,1,1
+2,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",2,1
+3,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,3,1
+4,Quelle affirmation concernant la composition du lait est exacte ?,4,1
+5,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",5,1
+6,Que faut-il retenir concernant la conservation par le froid ?,6,1
+7,Quelle affirmation concernant la conservation par le froid est exacte ?,7,1
+8,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",8,1
+9,Quelle situation clinique illustre le mieux les additifs alimentaires ?,9,1
+10,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,1,2
+11,Que faut-il retenir concernant la réaction de Maillard ?,2,2
+12,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",3,2
+13,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,4,2
+14,"Parmi les propositions suivantes, laquelle décrit correctement la composition du lait ?",5,2
+15,Que faut-il retenir concernant les additifs alimentaires ?,1,3
+16,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la composition du lait, sauf exception ?",2,3
+17,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",3,3
+18,Quelle situation clinique illustre le mieux la réaction de Maillard ?,4,3
+19,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",5,3
+20,Quelle situation clinique illustre le mieux la composition du lait ?,6,3
+21,Quelle affirmation concernant la composition du lait est exacte ?,7,3
+22,Quelle affirmation concernant les acides aminés essentiels est exacte ?,1,4
+23,Quelle affirmation concernant les lipoprotéines est exacte ?,2,4
+24,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les lipoprotéines, sauf exception ?",3,4
+25,Que faut-il retenir concernant les lipoprotéines ?,4,4
+26,Quelle situation clinique illustre le mieux les enzymes digestives ?,5,4
+27,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",6,4
+28,"Parmi les propositions suivantes, laquelle décrit correctement les enzymes digestives ?",7,4
+29,Quelle situation clinique illustre le mieux la bêta-oxydation ?,8,4
+30,Que faut-il retenir concernant les enzymes digestives ?,9,4
+31,Quelle affirmation concernant les acides aminés essentiels est exacte ?,10,4
+32,Que faut-il retenir concernant le régime hypoprotidique ?,1,5
+33,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'alimentation entérale, sauf exception ?",2,5
+34,Quelle situation clinique illustre le mieux l'alimentation entérale ?,3,5
+35,Que faut-il retenir concernant le régime hypoprotidique ?,4,5
+36,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation entérale ?",5,5
+37,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",6,5
+38,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation entérale ?",7,5
+39,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",8,5
+40,Quelle situation clinique illustre le mieux le régime hyposodé ?,9,5
+41,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",10,5
+42,Quelle affirmation concernant les textures modifiées est exacte ?,11,5
+43,Que faut-il retenir concernant le régime hyposodé ?,12,5
+44,Quelle situation clinique illustre le mieux le régime hyposodé ?,13,5
+45,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,14,5
+46,"Parmi les propositions suivantes, laquelle décrit correctement le rôle du foie ?",1,6
+47,Quelle affirmation concernant le rôle du foie est exacte ?,2,6
+48,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la régulation de la glycémie, sauf exception ?",3,6
+49,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,4,6
+50,Quelle situation clinique illustre le mieux la filtration rénale ?,5,6
+51,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la régulation de la glycémie, sauf exception ?",6,6
+52,"Parmi les propositions suivantes, laquelle décrit correctement la digestion des glucides ?",7,6
+53,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,1,7
+54,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",2,7
+55,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,3,7
+56,"Parmi les propositions suivantes, laquelle décrit correctement les besoins énergétiques de l'adulte ?",4,7
+57,Quelle situation clinique illustre le mieux les repères du PNNS ?,5,7
+58,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,6,7
+59,Que faut-il retenir concernant les repères du PNNS ?,7,7
+60,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,8,7
+61,Quelle situation clinique illustre le mieux les besoins de la personne âgée ?,9,7
+62,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'équilibre alimentaire, sauf exception ?",10,7
+63,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",11,7
+64,Que faut-il retenir concernant les apports en calcium ?,12,7
+65,Quelle affirmation concernant l'alimentation de la femme enceinte est exacte ?,13,7
+66,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",14,7
+67,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,15,7
+68,Quelle situation clinique illustre le mieux les besoins de la personne âgée ?,16,7
+69,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",1,8
+70,Quelle situation clinique illustre le mieux les dyslipidémies ?,2,8
+71,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant le diabète de type 2, sauf exception ?",3,8
+72,Que faut-il retenir concernant l'hypertension artérielle ?,4,8
+73,Que faut-il retenir concernant l'insuffisance rénale chronique ?,5,8
+74,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'hypertension artérielle, sauf exception ?",6,8
+75,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",7,8
+76,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",8,8
+77,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",9,8
+78,Quelle affirmation concernant l'insuffisance rénale chronique est exacte ?,10,8
+79,Que faut-il retenir concernant l'hypertension artérielle ?,11,8
+80,Quelle situation clinique illustre le mieux les apports en calcium ?,1,10
+81,Quelle affirmation concernant les besoins de la personne âgée est exacte ?,2,10
+82,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",3,10
+83,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",4,10
+84,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,5,10
+85,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",6,10
+86,Quelle affirmation concernant les apports en calcium est exacte ?,7,10
+87,Que faut-il retenir concernant les besoins de la personne âgée ?,8,10
+88,Quelle affirmation concernant les repères du PNNS est exacte ?,9,10
+89,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,10,10
+90,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",11,10
+91,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",12,10
+92,Quelle situation clinique illustre le mieux les besoins de la personne âgée ?,13,10
+93,Que faut-il retenir concernant les apports en calcium ?,14,10
+94,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,15,10
+95,Que faut-il retenir concernant les lipoprotéines ?,1,12
+96,Que faut-il retenir concernant le cycle de Krebs ?,2,12
+97,Quelle situation clinique illustre le mieux la glycolyse ?,3,12
+98,Quelle affirmation concernant les enzymes digestives est exacte ?,4,12
+99,Quelle situation clinique illustre le mieux les lipoprotéines ?,5,12
+100,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",6,12
+101,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",7,12
+102,Quelle affirmation concernant la glycolyse est exacte ?,8,12
+103,Que faut-il retenir concernant la bêta-oxydation ?,9,12
+104,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",10,12
+105,Quelle affirmation concernant les fibres alimentaires est exacte ?,1,14
+106,Quelle affirmation concernant la composition du lait est exacte ?,2,14
+107,Quelle affirmation concernant la conservation par le froid est exacte ?,3,14
+108,Que faut-il retenir concernant la réaction de Maillard ?,4,14
+109,Quelle affirmation concernant les fibres alimentaires est exacte ?,5,14
+110,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",6,14
+111,Quelle affirmation concernant la réaction de Maillard est exacte ?,7,14
+112,"Parmi les propositions suivantes, laquelle décrit correctement les fibres alimentaires ?",8,14
+113,Que faut-il retenir concernant les additifs alimentaires ?,9,14
+114,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",10,14
+115,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",1,15
+116,Quelle situation clinique illustre le mieux les apports en calcium ?,2,15
+117,Quelle situation clinique illustre le mieux les repères du PNNS ?,3,15
+118,Quelle situation clinique illustre le mieux les repères du PNNS ?,4,15
+119,Quelle affirmation concernant les repères du PNNS est exacte ?,5,15
+120,Quelle situation clinique illustre le mieux les repères du PNNS ?,6,15
+121,Quelle situation clinique illustre le mieux les repères du PNNS ?,7,15
+122,Quelle affirmation concernant les besoins énergétiques de l'adulte est exacte ?,8,15
+123,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,9,15
+124,Quelle affirmation concernant l'alimentation de la femme enceinte est exacte ?,10,15
+125,Quelle affirmation concernant les apports en calcium est exacte ?,11,15
+126,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,12,15
+127,Quelle situation clinique illustre le mieux les repères du PNNS ?,1,18
+128,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",2,18
+129,Que faut-il retenir concernant les apports en calcium ?,3,18
+130,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",4,18
+131,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",5,18
+132,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",6,18
+133,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les repères du PNNS, sauf exception ?",7,18
+134,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,8,18
+135,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",9,18
+136,Quelle affirmation concernant les besoins énergétiques de l'adulte est exacte ?,10,18
+137,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",11,18
+138,Quelle affirmation concernant les apports en calcium est exacte ?,12,18
+139,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",13,18
+140,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les besoins énergétiques de l'adulte, sauf exception ?",14,18
+141,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,15,18
+142,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,16,18
+143,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",17,18
+144,Quelle situation clinique illustre le mieux les repères du PNNS ?,18,18
+145,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les besoins de la personne âgée, sauf exception ?",1,19
+146,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",2,19
+147,Que faut-il retenir concernant les apports en calcium ?,3,19
+148,Quelle affirmation concernant les besoins énergétiques de l'adulte est exacte ?,4,19
+149,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,5,19
+150,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",6,19
+151,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",7,19
+152,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,8,19
+153,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'équilibre alimentaire, sauf exception ?",9,19
+154,Quelle affirmation concernant les besoins énergétiques de l'adulte est exacte ?,10,19
+155,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",1,20
+156,Quelle affirmation concernant les apports en calcium est exacte ?,2,20
+157,"Parmi les propositions suivantes, laquelle décrit correctement les besoins de la personne âgée ?",3,20
+158,Quelle affirmation concernant l'alimentation de la femme enceinte est exacte ?,4,20
+159,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,5,20
+160,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les besoins de la personne âgée, sauf exception ?",6,20
+161,Que faut-il retenir concernant les besoins de la personne âgée ?,7,20
+162,Quelle affirmation concernant l'équilibre alimentaire est exacte ?,8,20
+163,Quelle situation clinique illustre le mieux les repères du PNNS ?,9,20
+164,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",10,20
+165,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",11,20
+166,Que faut-il retenir concernant les lipoprotéines ?,1,21
+167,Que faut-il retenir concernant les acides aminés essentiels ?,2,21
+168,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la glycolyse, sauf exception ?",3,21
+169,Quelle affirmation concernant les acides aminés essentiels est exacte ?,4,21
+170,Que faut-il retenir concernant les enzymes digestives ?,5,21
+171,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",6,21
+172,Quelle situation clinique illustre le mieux les lipoprotéines ?,7,21
+173,Quelle affirmation concernant la bêta-oxydation est exacte ?,8,21
+174,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la glycolyse, sauf exception ?",9,21
+175,Que faut-il retenir concernant la glycolyse ?,10,21
+176,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",11,21
+177,Quelle affirmation concernant le cycle de Krebs est exacte ?,12,21
+178,"Parmi les propositions suivantes, laquelle décrit correctement la filtration rénale ?",1,25
+179,Quelle affirmation concernant la sécrétion biliaire est exacte ?,2,25
+180,Quelle situation clinique illustre le mieux la filtration rénale ?,3,25
+181,Quelle situation clinique illustre le mieux l'absorption intestinale ?,4,25
+182,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,5,25
+183,Quelle situation clinique illustre le mieux le rôle du foie ?,6,25
+184,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,7,25
+185,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,8,25
+186,Quelle affirmation concernant la régulation de la glycémie est exacte ?,9,25
+187,Quelle situation clinique illustre le mieux la régulation de la glycémie ?,10,25
+188,Quelle situation clinique illustre le mieux la filtration rénale ?,11,25
+189,"Parmi les propositions suivantes, laquelle décrit correctement le rôle du foie ?",12,25
+190,Quelle affirmation concernant la digestion des glucides est exacte ?,13,25
+191,Quelle affirmation concernant le rôle du foie est exacte ?,14,25
+192,Quelle situation clinique illustre le mieux la filtration rénale ?,1,27
+193,"Parmi les propositions suivantes, laquelle décrit correctement la digestion des glucides ?",2,27
+194,Quelle situation clinique illustre le mieux la filtration rénale ?,3,27
+195,Quelle situation clinique illustre le mieux la filtration rénale ?,4,27
+196,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,5,27
+197,Que faut-il retenir concernant les lipoprotéines ?,1,28
+198,Quelle affirmation concernant les lipoprotéines est exacte ?,2,28
+199,Quelle situation clinique illustre le mieux la glycolyse ?,3,28
+200,Quelle situation clinique illustre le mieux les lipoprotéines ?,4,28
+201,Quelle situation clinique illustre le mieux le cycle de Krebs ?,5,28
+202,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les acides aminés essentiels, sauf exception ?",6,28
+203,Quelle affirmation concernant les lipoprotéines est exacte ?,7,28
+204,Quelle situation clinique illustre le mieux les lipoprotéines ?,8,28
+205,Quelle affirmation concernant le cycle de Krebs est exacte ?,9,28
+206,Que faut-il retenir concernant les enzymes digestives ?,10,28
+207,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",11,28
+208,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,1,29
+209,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,2,29
+210,Quelle affirmation concernant l'alimentation de la femme enceinte est exacte ?,3,29
+211,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",4,29
+212,Que faut-il retenir concernant les repères du PNNS ?,5,29
+213,Quelle situation clinique illustre le mieux les apports en calcium ?,6,29
+214,Que faut-il retenir concernant les besoins de la personne âgée ?,7,29
+215,Que faut-il retenir concernant les besoins énergétiques de l'adulte ?,8,29
+216,Que faut-il retenir concernant l'équilibre alimentaire ?,9,29
+217,Quelle situation clinique illustre le mieux les repères du PNNS ?,10,29
+218,Quelle situation clinique illustre le mieux les apports en calcium ?,1,31
+219,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les repères du PNNS, sauf exception ?",2,31
+220,Que faut-il retenir concernant les besoins de la personne âgée ?,3,31
+221,Que faut-il retenir concernant les apports en calcium ?,4,31
+222,Quelle affirmation concernant l'équilibre alimentaire est exacte ?,5,31
+223,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",6,31
+224,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,7,31
+225,"Parmi les propositions suivantes, laquelle décrit correctement les besoins de la personne âgée ?",8,31
+226,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",9,31
+227,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",10,31
+228,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",11,31
+229,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,12,31
+230,Que faut-il retenir concernant les repères du PNNS ?,13,31
+231,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,14,31
+232,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",15,31
+233,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,16,31
+234,Que faut-il retenir concernant les repères du PNNS ?,17,31
+235,Que faut-il retenir concernant l'équilibre alimentaire ?,18,31
+236,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,1,32
+237,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les apports en calcium, sauf exception ?",2,32
+238,Que faut-il retenir concernant les besoins de la personne âgée ?,3,32
+239,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,4,32
+240,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les besoins de la personne âgée, sauf exception ?",5,32
+241,Quelle affirmation concernant les repères du PNNS est exacte ?,6,32
+242,Quelle situation clinique illustre le mieux les besoins de la personne âgée ?,7,32
+243,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,8,32
+244,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'alimentation de la femme enceinte, sauf exception ?",9,32
+245,Quelle affirmation concernant l'équilibre alimentaire est exacte ?,10,32
+246,"Parmi les propositions suivantes, laquelle décrit correctement la filtration rénale ?",1,33
+247,"Parmi les propositions suivantes, laquelle décrit correctement la filtration rénale ?",2,33
+248,"Parmi les propositions suivantes, laquelle décrit correctement la régulation de la glycémie ?",3,33
+249,Quelle affirmation concernant la filtration rénale est exacte ?,4,33
+250,Quelle situation clinique illustre le mieux la digestion des glucides ?,5,33
+251,Que faut-il retenir concernant la filtration rénale ?,6,33
+252,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la sécrétion biliaire, sauf exception ?",7,33
+253,Que faut-il retenir concernant le rôle du foie ?,8,33
+254,Quelle situation clinique illustre le mieux la régulation de la glycémie ?,9,33
+255,Quelle situation clinique illustre le mieux l'absorption intestinale ?,10,33
+256,Que faut-il retenir concernant les additifs alimentaires ?,1,35
+257,Quelle affirmation concernant les additifs alimentaires est exacte ?,2,35
+258,Quelle situation clinique illustre le mieux les fibres alimentaires ?,3,35
+259,Quelle situation clinique illustre le mieux la conservation par le froid ?,4,35
+260,Que faut-il retenir concernant la composition du lait ?,5,35
+261,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",6,35
+262,Quelle affirmation concernant la composition du lait est exacte ?,7,35
+263,Que faut-il retenir concernant la réaction de Maillard ?,8,35
+264,"Parmi les propositions suivantes, laquelle décrit correctement les fibres alimentaires ?",9,35
+265,Que faut-il retenir concernant la réaction de Maillard ?,10,35
+266,Que faut-il retenir concernant les fibres alimentaires ?,11,35
+267,Quelle affirmation concernant la réaction de Maillard est exacte ?,12,35
+268,Quelle affirmation concernant la réaction de Maillard est exacte ?,13,35
+269,Quelle affirmation concernant la composition du lait est exacte ?,14,35
+270,Quelle situation clinique illustre le mieux les additifs alimentaires ?,15,35
+271,"Parmi les propositions suivantes, laquelle décrit correctement la composition du lait ?",16,35
+272,"Parmi les propositions suivantes, laquelle décrit correctement la réaction de Maillard ?",17,35
+273,Que faut-il retenir concernant la réaction de Maillard ?,18,35
+274,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la conservation par le froid, sauf exception ?",19,35
+275,Que faut-il retenir concernant l'absorption intestinale ?,1,37
+276,Quelle affirmation concernant l'absorption intestinale est exacte ?,2,37
+277,"Parmi les propositions suivantes, laquelle décrit correctement l'absorption intestinale ?",3,37
+278,Que faut-il retenir concernant la digestion des glucides ?,4,37
+279,"Parmi les propositions suivantes, laquelle décrit correctement la digestion des glucides ?",5,37
+280,Quelle situation clinique illustre le mieux le rôle du foie ?,6,37
+281,Quelle affirmation concernant le rôle du foie est exacte ?,7,37
+282,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la sécrétion biliaire, sauf exception ?",8,37
+283,Quelle situation clinique illustre le mieux l'absorption intestinale ?,9,37
+284,Quelle affirmation concernant la sécrétion biliaire est exacte ?,10,37
+285,Que faut-il retenir concernant les enzymes digestives ?,1,38
+286,Quelle affirmation concernant les enzymes digestives est exacte ?,2,38
+287,Que faut-il retenir concernant le cycle de Krebs ?,3,38
+288,"Parmi les propositions suivantes, laquelle décrit correctement la bêta-oxydation ?",4,38
+289,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",5,38
+290,"Parmi les propositions suivantes, laquelle décrit correctement les enzymes digestives ?",6,38
+291,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",1,39
+292,Quelle affirmation concernant le régime hyposodé est exacte ?,2,39
+293,Quelle situation clinique illustre le mieux les textures modifiées ?,3,39
+294,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,4,39
+295,Quelle affirmation concernant le régime sans gluten est exacte ?,5,39
+296,Quelle affirmation concernant le régime hyposodé est exacte ?,6,39
+297,Que faut-il retenir concernant la prise en charge de l'obésité ?,7,39
+298,Quelle affirmation concernant l'hypertension artérielle est exacte ?,1,40
+299,Quelle affirmation concernant la maladie cœliaque est exacte ?,2,40
+300,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",3,40
+301,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",4,40
+302,Quelle situation clinique illustre le mieux la dénutrition ?,5,40
+303,Quelle affirmation concernant l'hypertension artérielle est exacte ?,6,40
+304,"Parmi les propositions suivantes, laquelle décrit correctement la composition du lait ?",1,41
+305,Quelle affirmation concernant les additifs alimentaires est exacte ?,2,41
+306,"Parmi les propositions suivantes, laquelle décrit correctement les fibres alimentaires ?",3,41
+307,"Parmi les propositions suivantes, laquelle décrit correctement la composition du lait ?",4,41
+308,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",5,41
+309,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",1,42
+310,Quelle affirmation concernant les textures modifiées est exacte ?,2,42
+311,Que faut-il retenir concernant le régime hypoprotidique ?,3,42
+312,Quelle situation clinique illustre le mieux les textures modifiées ?,4,42
+313,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",5,42
+314,Quelle affirmation concernant le régime sans gluten est exacte ?,6,42
+315,Quelle affirmation concernant le régime hypoprotidique est exacte ?,7,42
+316,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,8,42
+317,Quelle affirmation concernant le régime hyposodé est exacte ?,9,42
+318,Quelle situation clinique illustre le mieux le régime hyposodé ?,10,42
+319,Quelle affirmation concernant le régime hypoprotidique est exacte ?,1,46
+320,Quelle affirmation concernant le régime sans gluten est exacte ?,2,46
+321,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,3,46
+322,Que faut-il retenir concernant la prise en charge de l'obésité ?,4,46
+323,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",5,46
+324,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",6,46
+325,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",7,46
+326,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",8,46
+327,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",9,46
+328,Quelle affirmation concernant le régime sans gluten est exacte ?,10,46
+329,Que faut-il retenir concernant l'alimentation entérale ?,11,46
+330,Quelle situation clinique illustre le mieux le régime sans gluten ?,12,46
+331,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",13,46
+332,Quelle affirmation concernant les textures modifiées est exacte ?,14,46
+333,Que faut-il retenir concernant le régime sans gluten ?,15,46
+334,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",1,47
+335,Que faut-il retenir concernant la dénutrition ?,2,47
+336,Quelle affirmation concernant les dyslipidémies est exacte ?,3,47
+337,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",4,47
+338,Quelle situation clinique illustre le mieux l'insuffisance rénale chronique ?,5,47
+339,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",6,47
+340,Quelle affirmation concernant l'insuffisance rénale chronique est exacte ?,7,47
+341,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",8,47
+342,Quelle affirmation concernant le diabète de type 2 est exacte ?,9,47
+343,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",10,47
+344,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",11,47
+345,Que faut-il retenir concernant les dyslipidémies ?,12,47
+346,Que faut-il retenir concernant le diabète de type 2 ?,13,47
+347,Que faut-il retenir concernant la dénutrition ?,14,47
+348,Quelle situation clinique illustre le mieux le rôle du foie ?,1,48
+349,"Parmi les propositions suivantes, laquelle décrit correctement le rôle du foie ?",2,48
+350,Que faut-il retenir concernant l'absorption intestinale ?,3,48
+351,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la digestion des glucides, sauf exception ?",4,48
+352,Que faut-il retenir concernant la sécrétion biliaire ?,5,48
+353,Quelle situation clinique illustre le mieux la réaction de Maillard ?,1,50
+354,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",2,50
+355,Quelle affirmation concernant les fibres alimentaires est exacte ?,3,50
+356,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",4,50
+357,Quelle situation clinique illustre le mieux les fibres alimentaires ?,5,50
+358,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",6,50
+359,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,7,50
+360,Quelle affirmation concernant la réaction de Maillard est exacte ?,8,50
+361,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,9,50
+362,Quelle situation clinique illustre le mieux les allergènes à déclaration obligatoire ?,10,50
+363,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",11,50
+364,Quelle affirmation concernant la conservation par le froid est exacte ?,12,50
+365,Quelle situation clinique illustre le mieux la glycolyse ?,1,51
+366,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",2,51
+367,Quelle affirmation concernant les lipoprotéines est exacte ?,3,51
+368,Quelle situation clinique illustre le mieux les lipoprotéines ?,4,51
+369,Quelle situation clinique illustre le mieux les enzymes digestives ?,5,51
+370,Quelle affirmation concernant les lipoprotéines est exacte ?,6,51
+371,Que faut-il retenir concernant l'insuffisance rénale chronique ?,1,52
+372,Quelle situation clinique illustre le mieux la maladie cœliaque ?,2,52
+373,Quelle affirmation concernant le diabète de type 2 est exacte ?,3,52
+374,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",4,52
+375,Quelle affirmation concernant le diabète de type 2 est exacte ?,5,52
+376,Quelle situation clinique illustre le mieux la dénutrition ?,6,52
+377,Que faut-il retenir concernant la dénutrition ?,7,52
+378,Que faut-il retenir concernant l'hypertension artérielle ?,8,52
+379,Quelle affirmation concernant la maladie cœliaque est exacte ?,9,52
+380,Que faut-il retenir concernant la dénutrition ?,10,52
+381,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",11,52
+382,Quelle affirmation concernant les dyslipidémies est exacte ?,12,52
+383,Quelle affirmation concernant l'hypertension artérielle est exacte ?,13,52
+384,Que faut-il retenir concernant la dénutrition ?,14,52
+385,Que faut-il retenir concernant l'hypertension artérielle ?,15,52
+386,Quelle situation clinique illustre le mieux la maladie cœliaque ?,16,52
+387,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",17,52
+388,Quelle affirmation concernant la maladie cœliaque est exacte ?,18,52
+389,Que faut-il retenir concernant la maladie cœliaque ?,19,52
+390,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",1,53
+391,Quelle situation clinique illustre le mieux les lipoprotéines ?,2,53
+392,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",3,53
+393,Quelle situation clinique illustre le mieux les lipoprotéines ?,4,53
+394,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",5,53
+395,Quelle situation clinique illustre le mieux le cycle de Krebs ?,6,53
+396,Que faut-il retenir concernant la sécrétion biliaire ?,1,54
+397,"Parmi les propositions suivantes, laquelle décrit correctement la régulation de la glycémie ?",2,54
+398,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la sécrétion biliaire, sauf exception ?",3,54
+399,Que faut-il retenir concernant la digestion des glucides ?,4,54
+400,Quelle affirmation concernant l'absorption intestinale est exacte ?,5,54
+401,Quelle affirmation concernant l'absorption intestinale est exacte ?,6,54
+402,Quelle situation clinique illustre le mieux la filtration rénale ?,7,54
+403,Que faut-il retenir concernant la digestion des glucides ?,8,54
+404,Quelle situation clinique illustre le mieux la digestion des glucides ?,9,54
+405,Quelle affirmation concernant le rôle du foie est exacte ?,10,54
+406,Quelle affirmation concernant la filtration rénale est exacte ?,11,54
+407,Quelle affirmation concernant l'absorption intestinale est exacte ?,12,54
+408,Que faut-il retenir concernant les textures modifiées ?,1,55
+409,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",2,55
+410,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",3,55
+411,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",4,55
+412,Quelle affirmation concernant l'alimentation entérale est exacte ?,5,55
+413,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",6,55
+414,Que faut-il retenir concernant les textures modifiées ?,7,55
+415,Que faut-il retenir concernant le régime sans gluten ?,8,55
+416,Que faut-il retenir concernant le régime hypoprotidique ?,1,56
+417,Que faut-il retenir concernant les textures modifiées ?,2,56
+418,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'alimentation entérale, sauf exception ?",3,56
+419,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,4,56
+420,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'alimentation entérale, sauf exception ?",5,56
+421,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'alimentation entérale, sauf exception ?",6,56
+422,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",7,56
+423,Quelle affirmation concernant l'alimentation entérale est exacte ?,8,56
+424,Quelle situation clinique illustre le mieux le régime hyposodé ?,9,56
+425,Quelle situation clinique illustre le mieux le régime hypoprotidique ?,10,56
+426,Que faut-il retenir concernant l'alimentation entérale ?,11,56
+427,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",12,56
+428,Quelle affirmation concernant le régime hypoprotidique est exacte ?,13,56
+429,Quelle situation clinique illustre le mieux les enzymes digestives ?,1,57
+430,Que faut-il retenir concernant la bêta-oxydation ?,2,57
+431,Que faut-il retenir concernant la glycolyse ?,3,57
+432,Que faut-il retenir concernant les lipoprotéines ?,4,57
+433,Que faut-il retenir concernant les enzymes digestives ?,5,57
+434,Quelle affirmation concernant les enzymes digestives est exacte ?,6,57
+435,Que faut-il retenir concernant la glycolyse ?,7,57
+436,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",8,57
+437,Quelle affirmation concernant le cycle de Krebs est exacte ?,9,57
+438,Que faut-il retenir concernant la glycolyse ?,1,58
+439,Quelle situation clinique illustre le mieux la bêta-oxydation ?,2,58
+440,Quelle situation clinique illustre le mieux le cycle de Krebs ?,3,58
+441,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",4,58
+442,"Parmi les propositions suivantes, laquelle décrit correctement la glycolyse ?",5,58
+443,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les acides aminés essentiels, sauf exception ?",6,58
+444,Que faut-il retenir concernant les lipoprotéines ?,7,58
+445,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",8,58
+446,Que faut-il retenir concernant la glycolyse ?,9,58
+447,Quelle situation clinique illustre le mieux les lipoprotéines ?,10,58
+448,Que faut-il retenir concernant les lipoprotéines ?,11,58
+449,Quelle affirmation concernant les enzymes digestives est exacte ?,12,58
+450,Que faut-il retenir concernant la bêta-oxydation ?,13,58
+451,Que faut-il retenir concernant les lipoprotéines ?,14,58
+452,Que faut-il retenir concernant les lipoprotéines ?,15,58
+453,Que faut-il retenir concernant les dyslipidémies ?,1,61
+454,Que faut-il retenir concernant l'hypertension artérielle ?,2,61
+455,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",3,61
+456,Quelle affirmation concernant les dyslipidémies est exacte ?,4,61
+457,Que faut-il retenir concernant la maladie cœliaque ?,5,61
+458,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",6,61
+459,Quelle affirmation concernant le diabète de type 2 est exacte ?,7,61
+460,Que faut-il retenir concernant l'insuffisance rénale chronique ?,1,62
+461,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",2,62
+462,Que faut-il retenir concernant l'insuffisance rénale chronique ?,3,62
+463,Que faut-il retenir concernant la maladie cœliaque ?,4,62
+464,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",5,62
+465,Quelle situation clinique illustre le mieux le diabète de type 2 ?,6,62
+466,Quelle situation clinique illustre le mieux la maladie cœliaque ?,7,62
+467,Quelle situation clinique illustre le mieux les dyslipidémies ?,8,62
+468,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",9,62
+469,Que faut-il retenir concernant la dénutrition ?,10,62
+470,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",11,62
+471,Que faut-il retenir concernant le diabète de type 2 ?,12,62
+472,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'insuffisance rénale chronique, sauf exception ?",13,62
+473,Quelle affirmation concernant le diabète de type 2 est exacte ?,14,62
+474,Quelle situation clinique illustre le mieux le diabète de type 2 ?,15,62
+475,Quelle affirmation concernant la maladie cœliaque est exacte ?,16,62
+476,Que faut-il retenir concernant la maladie cœliaque ?,17,62
+477,Quelle affirmation concernant l'insuffisance rénale chronique est exacte ?,18,62
+478,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",1,63
+479,Quelle situation clinique illustre le mieux la maladie cœliaque ?,2,63
+480,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",3,63
+481,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",4,63
+482,Quelle affirmation concernant l'hypertension artérielle est exacte ?,5,63
+483,Que faut-il retenir concernant l'insuffisance rénale chronique ?,6,63
+484,Quelle situation clinique illustre le mieux la maladie cœliaque ?,7,63
+485,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",8,63
+486,Que faut-il retenir concernant le diabète de type 2 ?,9,63
+487,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",10,63
+488,Quelle situation clinique illustre le mieux l'insuffisance rénale chronique ?,11,63
+489,Que faut-il retenir concernant le cycle de Krebs ?,1,64
+490,Quelle affirmation concernant les enzymes digestives est exacte ?,2,64
+491,"Parmi les propositions suivantes, laquelle décrit correctement la glycolyse ?",3,64
+492,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",4,64
+493,Quelle affirmation concernant les lipoprotéines est exacte ?,5,64
+494,Quelle situation clinique illustre le mieux le cycle de Krebs ?,6,64
+495,Quelle situation clinique illustre le mieux les acides aminés essentiels ?,7,64
+496,"Parmi les propositions suivantes, laquelle décrit correctement la glycolyse ?",8,64
+497,Quelle situation clinique illustre le mieux la bêta-oxydation ?,9,64
+498,Quelle situation clinique illustre le mieux le cycle de Krebs ?,10,64
+499,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",11,64
+500,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",12,64
+501,Quelle affirmation concernant les enzymes digestives est exacte ?,13,64
+502,"Parmi les propositions suivantes, laquelle décrit correctement la bêta-oxydation ?",14,64
+503,"Parmi les propositions suivantes, laquelle décrit correctement les enzymes digestives ?",15,64
+504,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,1,65
+505,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,2,65
+506,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant le régime sans gluten, sauf exception ?",3,65
+507,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la prise en charge de l'obésité, sauf exception ?",4,65
+508,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",5,65
+509,Que faut-il retenir concernant la prise en charge de l'obésité ?,6,65
+510,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant le régime sans gluten, sauf exception ?",7,65
+511,Quelle affirmation concernant les textures modifiées est exacte ?,8,65
+512,Quelle affirmation concernant l'alimentation entérale est exacte ?,9,65
+513,Que faut-il retenir concernant les textures modifiées ?,10,65
+514,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",11,65
+515,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",12,65
+516,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les textures modifiées, sauf exception ?",13,65
+517,Quelle affirmation concernant le régime hypoprotidique est exacte ?,14,65
+518,Que faut-il retenir concernant le régime sans gluten ?,15,65
+519,Quelle situation clinique illustre le mieux les textures modifiées ?,16,65
+520,Quelle affirmation concernant les acides aminés essentiels est exacte ?,1,66
+521,Quelle affirmation concernant la bêta-oxydation est exacte ?,2,66
+522,Quelle affirmation concernant la glycolyse est exacte ?,3,66
+523,Quelle situation clinique illustre le mieux les enzymes digestives ?,4,66
+524,Quelle affirmation concernant les acides aminés essentiels est exacte ?,5,66
+525,Quelle affirmation concernant le cycle de Krebs est exacte ?,6,66
+526,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",7,66
+527,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",8,66
+528,Que faut-il retenir concernant les acides aminés essentiels ?,9,66
+529,"Parmi les propositions suivantes, laquelle décrit correctement la bêta-oxydation ?",10,66
+530,Que faut-il retenir concernant les enzymes digestives ?,11,66
+531,Que faut-il retenir concernant la bêta-oxydation ?,12,66
+532,"Parmi les propositions suivantes, laquelle décrit correctement les lipoprotéines ?",13,66
+533,Quelle affirmation concernant les acides aminés essentiels est exacte ?,14,66
+534,"Parmi les propositions suivantes, laquelle décrit correctement la bêta-oxydation ?",15,66
+535,Que faut-il retenir concernant les enzymes digestives ?,16,66
+536,"Parmi les propositions suivantes, laquelle décrit correctement le cycle de Krebs ?",17,66
+537,Que faut-il retenir concernant les enzymes digestives ?,18,66
+538,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",19,66
+539,"Parmi les propositions suivantes, laquelle décrit correctement la bêta-oxydation ?",20,66
+540,Quelle affirmation concernant le régime hypoprotidique est exacte ?,1,67
+541,Quelle situation clinique illustre le mieux les textures modifiées ?,2,67
+542,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",3,67
+543,Que faut-il retenir concernant la prise en charge de l'obésité ?,4,67
+544,Que faut-il retenir concernant le régime hyposodé ?,5,67
+545,Quelle affirmation concernant les textures modifiées est exacte ?,6,67
+546,Quelle affirmation concernant l'alimentation entérale est exacte ?,7,67
+547,Quelle situation clinique illustre le mieux la bêta-oxydation ?,1,68
+548,Quelle situation clinique illustre le mieux les enzymes digestives ?,2,68
+549,Quelle situation clinique illustre le mieux le cycle de Krebs ?,3,68
+550,"Parmi les propositions suivantes, laquelle décrit correctement les acides aminés essentiels ?",4,68
+551,Quelle affirmation concernant les lipoprotéines est exacte ?,5,68
+552,Quelle situation clinique illustre le mieux les acides aminés essentiels ?,6,68
+553,Que faut-il retenir concernant le cycle de Krebs ?,7,68
+554,Quelle situation clinique illustre le mieux la glycolyse ?,8,68
+555,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",1,70
+556,"Parmi les propositions suivantes, laquelle décrit correctement les besoins de la personne âgée ?",2,70
+557,Que faut-il retenir concernant les besoins de la personne âgée ?,3,70
+558,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,4,70
+559,Que faut-il retenir concernant l'alimentation de la femme enceinte ?,5,70
+560,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",6,70
+561,"Parmi les propositions suivantes, laquelle décrit correctement les repères du PNNS ?",7,70
+562,Que faut-il retenir concernant la filtration rénale ?,1,71
+563,"Parmi les propositions suivantes, laquelle décrit correctement l'absorption intestinale ?",2,71
+564,Quelle situation clinique illustre le mieux le rôle du foie ?,3,71
+565,"Parmi les propositions suivantes, laquelle décrit correctement la sécrétion biliaire ?",4,71
+566,Que faut-il retenir concernant le rôle du foie ?,5,71
+567,Que faut-il retenir concernant le rôle du foie ?,6,71
+568,Quelle affirmation concernant la digestion des glucides est exacte ?,7,71
+569,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'absorption intestinale, sauf exception ?",1,73
+570,Que faut-il retenir concernant la régulation de la glycémie ?,2,73
+571,Quelle situation clinique illustre le mieux la filtration rénale ?,3,73
+572,Quelle situation clinique illustre le mieux le rôle du foie ?,4,73
+573,Que faut-il retenir concernant la régulation de la glycémie ?,5,73
+574,Que faut-il retenir concernant la digestion des glucides ?,6,73
+575,"Parmi les propositions suivantes, laquelle décrit correctement l'absorption intestinale ?",7,73
+576,Quelle affirmation concernant l'absorption intestinale est exacte ?,8,73
+577,Quelle affirmation concernant la digestion des glucides est exacte ?,9,73
+578,Quelle affirmation concernant la régulation de la glycémie est exacte ?,10,73
+579,Quelle situation clinique illustre le mieux le rôle du foie ?,11,73
+580,"Parmi les propositions suivantes, laquelle décrit correctement la régulation de la glycémie ?",12,73
+581,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,1,74
+582,Quelle affirmation concernant le régime sans gluten est exacte ?,2,74
+583,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",3,74
+584,Quelle situation clinique illustre le mieux l'alimentation entérale ?,4,74
+585,Que faut-il retenir concernant les textures modifiées ?,5,74
+586,Quelle affirmation concernant le régime hypoprotidique est exacte ?,6,74
+587,Quelle affirmation concernant le régime hyposodé est exacte ?,7,74
+588,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,8,74
+589,Quelle affirmation concernant le régime sans gluten est exacte ?,9,74
+590,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation entérale ?",10,74
+591,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,11,74
+592,Quelle situation clinique illustre le mieux le régime hypoprotidique ?,12,74
+593,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,13,74
+594,Quelle situation clinique illustre le mieux le régime sans gluten ?,14,74
+595,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation entérale ?",15,74
+596,Quelle affirmation concernant le régime hypoprotidique est exacte ?,16,74
+597,Quelle situation clinique illustre le mieux le régime sans gluten ?,17,74
+598,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",18,74
+599,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",19,74
+600,Quelle situation clinique illustre le mieux les textures modifiées ?,20,74
+601,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,1,75
+602,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,2,75
+603,"Parmi les propositions suivantes, laquelle décrit correctement le régime sans gluten ?",3,75
+604,Quelle situation clinique illustre le mieux le régime sans gluten ?,4,75
+605,Que faut-il retenir concernant la prise en charge de l'obésité ?,5,75
+606,Quelle affirmation concernant le régime hyposodé est exacte ?,6,75
+607,"Parmi les propositions suivantes, laquelle décrit correctement les textures modifiées ?",7,75
+608,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,8,75
+609,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,9,75
+610,Quelle affirmation concernant la prise en charge de l'obésité est exacte ?,10,75
+611,Quelle affirmation concernant les textures modifiées est exacte ?,11,75
+612,"Parmi les propositions suivantes, laquelle décrit correctement le régime hyposodé ?",12,75
+613,Quelle affirmation concernant le régime hyposodé est exacte ?,13,75
+614,Quelle affirmation concernant le régime hyposodé est exacte ?,14,75
+615,Que faut-il retenir concernant le régime sans gluten ?,15,75
+616,Quelle affirmation concernant le régime hyposodé est exacte ?,16,75
+617,Quelle situation clinique illustre le mieux le régime hyposodé ?,17,75
+618,Quelle affirmation concernant les textures modifiées est exacte ?,18,75
+619,Quelle situation clinique illustre le mieux l'alimentation entérale ?,19,75
+620,"Parmi les propositions suivantes, laquelle décrit correctement la prise en charge de l'obésité ?",20,75
+621,Quelle affirmation concernant le diabète de type 2 est exacte ?,1,76
+622,Que faut-il retenir concernant la dénutrition ?,2,76
+623,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant le diabète de type 2, sauf exception ?",3,76
+624,Quelle affirmation concernant la maladie cœliaque est exacte ?,4,76
+625,"Parmi les propositions suivantes, laquelle décrit correctement la maladie cœliaque ?",5,76
+626,Que faut-il retenir concernant l'insuffisance rénale chronique ?,6,76
+627,Que faut-il retenir concernant le diabète de type 2 ?,7,76
+628,Quelle situation clinique illustre le mieux la dénutrition ?,8,76
+629,Que faut-il retenir concernant la maladie cœliaque ?,9,76
+630,Quelle situation clinique illustre le mieux la maladie cœliaque ?,10,76
+631,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",11,76
+632,"Parmi les propositions suivantes, laquelle décrit correctement la composition du lait ?",1,77
+633,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",2,77
+634,Quelle affirmation concernant les additifs alimentaires est exacte ?,3,77
+635,Que faut-il retenir concernant la composition du lait ?,4,77
+636,"Parmi les propositions suivantes, laquelle décrit correctement la réaction de Maillard ?",5,77
+637,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,6,77
+638,Quelle affirmation concernant la réaction de Maillard est exacte ?,7,77
+639,Que faut-il retenir concernant les additifs alimentaires ?,8,77
+640,Quelle affirmation concernant la conservation par le froid est exacte ?,9,77
+641,Quelle affirmation concernant la composition du lait est exacte ?,10,77
+642,Quelle affirmation concernant la conservation par le froid est exacte ?,11,77
+643,"Parmi les propositions suivantes, laquelle décrit correctement les allergènes à déclaration obligatoire ?",12,77
+644,Que faut-il retenir concernant les additifs alimentaires ?,13,77
+645,Que faut-il retenir concernant les besoins de la personne âgée ?,1,78
+646,Quelle affirmation concernant les repères du PNNS est exacte ?,2,78
+647,Quelle situation clinique illustre le mieux les besoins énergétiques de l'adulte ?,3,78
+648,"Parmi les propositions suivantes, laquelle décrit correctement l'alimentation de la femme enceinte ?",4,78
+649,Quelle affirmation concernant les besoins de la personne âgée est exacte ?,5,78
+650,Quelle situation clinique illustre le mieux l'alimentation de la femme enceinte ?,6,78
+651,Que faut-il retenir concernant les apports en calcium ?,7,78
+652,"Parmi les propositions suivantes, laquelle décrit correctement l'équilibre alimentaire ?",8,78
+653,"Parmi les propositions suivantes, laquelle décrit correctement les apports en calcium ?",9,78
+654,Quelle affirmation concernant les repères du PNNS est exacte ?,10,78
+655,Que faut-il retenir concernant l'équilibre alimentaire ?,11,78
+656,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les besoins de la personne âgée, sauf exception ?",12,78
+657,Quelle affirmation concernant l'alimentation de la femme enceinte est exacte ?,13,78
+658,Quelle situation clinique illustre le mieux les besoins de la personne âgée ?,14,78
+659,Quelle affirmation concernant les apports en calcium est exacte ?,15,78
+660,Quelle situation clinique illustre le mieux l'équilibre alimentaire ?,16,78
+661,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les repères du PNNS, sauf exception ?",17,78
+662,Quelle situation clinique illustre le mieux la dénutrition ?,1,79
+663,Quelle situation clinique illustre le mieux le diabète de type 2 ?,2,79
+664,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",3,79
+665,"Parmi les propositions suivantes, laquelle décrit correctement la maladie cœliaque ?",4,79
+666,Quelle situation clinique illustre le mieux les dyslipidémies ?,5,79
+667,Quelle affirmation concernant la dénutrition est exacte ?,6,79
+668,Quelle situation clinique illustre le mieux le diabète de type 2 ?,7,79
+669,Que faut-il retenir concernant le diabète de type 2 ?,8,79
+670,Quelle situation clinique illustre le mieux le diabète de type 2 ?,9,79
+671,Que faut-il retenir concernant la maladie cœliaque ?,10,79
+672,"Parmi les propositions suivantes, laquelle décrit correctement le diabète de type 2 ?",11,79
+673,Quelle situation clinique illustre le mieux la dénutrition ?,12,79
+674,Quelle affirmation concernant l'hypertension artérielle est exacte ?,13,79
+675,Quelle situation clinique illustre le mieux les dyslipidémies ?,14,79
+676,Quelle situation clinique illustre le mieux l'insuffisance rénale chronique ?,15,79
+677,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,16,79
+678,Que faut-il retenir concernant le diabète de type 2 ?,17,79
+679,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les dyslipidémies, sauf exception ?",18,79
+680,Que faut-il retenir concernant les fibres alimentaires ?,1,80
+681,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,2,80
+682,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les fibres alimentaires, sauf exception ?",3,80
+683,Que faut-il retenir concernant la conservation par le froid ?,4,80
+684,Quelle situation clinique illustre le mieux les fibres alimentaires ?,5,80
+685,Que faut-il retenir concernant la réaction de Maillard ?,6,80
+686,Que faut-il retenir concernant la composition du lait ?,7,80
+687,Quelle situation clinique illustre le mieux la filtration rénale ?,1,81
+688,Que faut-il retenir concernant la filtration rénale ?,2,81
+689,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant l'absorption intestinale, sauf exception ?",3,81
+690,Que faut-il retenir concernant la filtration rénale ?,4,81
+691,"Parmi les propositions suivantes, laquelle décrit correctement le rôle du foie ?",5,81
+692,Que faut-il retenir concernant la filtration rénale ?,6,81
+693,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la filtration rénale, sauf exception ?",7,81
+694,Que faut-il retenir concernant la filtration rénale ?,8,81
+695,Que faut-il retenir concernant la régulation de la glycémie ?,9,81
+696,"Parmi les propositions suivantes, laquelle décrit correctement la régulation de la glycémie ?",10,81
+697,Quelle affirmation concernant la digestion des glucides est exacte ?,11,81
+698,Que faut-il retenir concernant l'hypertension artérielle ?,1,82
+699,Que faut-il retenir concernant l'insuffisance rénale chronique ?,2,82
+700,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",3,82
+701,Que faut-il retenir concernant le diabète de type 2 ?,4,82
+702,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",5,82
+703,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la dénutrition, sauf exception ?",6,82
+704,Que faut-il retenir concernant la maladie cœliaque ?,7,82
+705,Que faut-il retenir concernant l'insuffisance rénale chronique ?,8,82
+706,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",9,82
+707,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la maladie cœliaque, sauf exception ?",10,82
+708,Quelle situation clinique illustre le mieux le diabète de type 2 ?,11,82
+709,Quelle affirmation concernant l'insuffisance rénale chronique est exacte ?,12,82
+710,Quelle affirmation concernant les dyslipidémies est exacte ?,13,82
+711,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,14,82
+712,Quelle situation clinique illustre le mieux l'insuffisance rénale chronique ?,15,82
+713,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",16,82
+714,Quelle affirmation concernant l'absorption intestinale est exacte ?,1,83
+715,Quelle affirmation concernant la sécrétion biliaire est exacte ?,2,83
+716,"Parmi les propositions suivantes, laquelle décrit correctement la digestion des glucides ?",3,83
+717,"Parmi les propositions suivantes, laquelle décrit correctement la filtration rénale ?",4,83
+718,Quelle affirmation concernant la filtration rénale est exacte ?,5,83
+719,Quelle affirmation concernant la digestion des glucides est exacte ?,6,83
+720,"Parmi les propositions suivantes, laquelle décrit correctement l'absorption intestinale ?",7,83
+721,Quelle situation clinique illustre le mieux la régulation de la glycémie ?,8,83
+722,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",1,84
+723,Quelle affirmation concernant l'hypertension artérielle est exacte ?,2,84
+724,Quelle affirmation concernant l'hypertension artérielle est exacte ?,3,84
+725,Quelle situation clinique illustre le mieux la dénutrition ?,4,84
+726,Que faut-il retenir concernant la dénutrition ?,5,84
+727,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant la maladie cœliaque, sauf exception ?",6,84
+728,Quelle affirmation concernant la maladie cœliaque est exacte ?,7,84
+729,Quelle affirmation concernant l'hypertension artérielle est exacte ?,8,84
+730,"Parmi les propositions suivantes, laquelle décrit correctement la maladie cœliaque ?",9,84
+731,Quelle situation clinique illustre le mieux la maladie cœliaque ?,10,84
+732,Que faut-il retenir concernant l'insuffisance rénale chronique ?,1,85
+733,Que faut-il retenir concernant les dyslipidémies ?,2,85
+734,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,3,85
+735,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",4,85
+736,Que faut-il retenir concernant l'insuffisance rénale chronique ?,5,85
+737,Que faut-il retenir concernant le diabète de type 2 ?,6,85
+738,Quelle affirmation concernant la maladie cœliaque est exacte ?,7,85
+739,Quelle situation clinique illustre le mieux le diabète de type 2 ?,8,85
+740,Que faut-il retenir concernant la dénutrition ?,9,85
+741,Que faut-il retenir concernant les dyslipidémies ?,10,85
+742,"Parmi les propositions suivantes, laquelle décrit correctement l'hypertension artérielle ?",11,85
+743,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,12,85
+744,"Parmi les propositions suivantes, laquelle décrit correctement les dyslipidémies ?",13,85
+745,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,14,85
+746,Quelle situation clinique illustre le mieux la dénutrition ?,15,85
+747,"Parmi les propositions suivantes, laquelle décrit correctement la maladie cœliaque ?",16,85
+748,Quelle situation clinique illustre le mieux l'hypertension artérielle ?,17,85
+749,Quelle affirmation concernant les dyslipidémies est exacte ?,18,85
+750,Quelle affirmation concernant la dénutrition est exacte ?,19,85
+751,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",20,85
+752,Quelle situation clinique illustre le mieux la régulation de la glycémie ?,1,86
+753,Quelle situation clinique illustre le mieux le rôle du foie ?,2,86
+754,Quelle situation clinique illustre le mieux la digestion des glucides ?,3,86
+755,Quelle situation clinique illustre le mieux le rôle du foie ?,4,86
+756,"Parmi les propositions suivantes, laquelle décrit correctement la régulation de la glycémie ?",5,86
+757,Quelle situation clinique illustre le mieux la digestion des glucides ?,6,86
+758,Quelle situation clinique illustre le mieux la filtration rénale ?,7,86
+759,Que faut-il retenir concernant la digestion des glucides ?,8,86
+760,Que faut-il retenir concernant la sécrétion biliaire ?,9,86
+761,"Parmi les propositions suivantes, laquelle décrit correctement le rôle du foie ?",10,86
+762,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,11,86
+763,"Parmi les propositions suivantes, laquelle décrit correctement la sécrétion biliaire ?",12,86
+764,Quelle affirmation concernant le rôle du foie est exacte ?,13,86
+765,Que faut-il retenir concernant la sécrétion biliaire ?,14,86
+766,"Parmi les propositions suivantes, laquelle décrit correctement la sécrétion biliaire ?",15,86
+767,Quelle affirmation concernant la digestion des glucides est exacte ?,16,86
+768,Que faut-il retenir concernant la filtration rénale ?,17,86
+769,Quelle situation clinique illustre le mieux la digestion des glucides ?,18,86
+770,Que faut-il retenir concernant la sécrétion biliaire ?,19,86
+771,Quelle situation clinique illustre le mieux la sécrétion biliaire ?,20,86
+772,Que faut-il retenir concernant les allergènes à déclaration obligatoire ?,1,87
+773,Quelle situation clinique illustre le mieux la composition du lait ?,2,87
+774,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,3,87
+775,Que faut-il retenir concernant la conservation par le froid ?,4,87
+776,Que faut-il retenir concernant la conservation par le froid ?,5,87
+777,Que faut-il retenir concernant la conservation par le froid ?,6,87
+778,Quelle affirmation concernant les fibres alimentaires est exacte ?,7,87
+779,Quelle situation clinique illustre le mieux la composition du lait ?,8,87
+780,"Parmi les propositions suivantes, laquelle décrit correctement les additifs alimentaires ?",9,87
+781,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",10,87
+782,Quelle affirmation concernant la conservation par le froid est exacte ?,11,87
+783,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,12,87
+784,Quelle affirmation concernant la conservation par le froid est exacte ?,13,87
+785,"Parmi les propositions suivantes, laquelle décrit correctement les fibres alimentaires ?",14,87
+786,Quelle affirmation concernant la conservation par le froid est exacte ?,15,87
+787,Quelle situation clinique illustre le mieux la conservation par le froid ?,16,87
+788,"Parmi les propositions suivantes, laquelle décrit correctement la conservation par le froid ?",17,87
+789,Que faut-il retenir concernant les fibres alimentaires ?,18,87
+790,Que faut-il retenir concernant l'insuffisance rénale chronique ?,1,88
+791,Quelle affirmation concernant la maladie cœliaque est exacte ?,2,88
+792,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",3,88
+793,Quelle situation clinique illustre le mieux la dénutrition ?,4,88
+794,Quelle affirmation concernant le diabète de type 2 est exacte ?,5,88
+795,Quelle affirmation concernant le diabète de type 2 est exacte ?,6,88
+796,Quelle situation clinique illustre le mieux les dyslipidémies ?,7,88
+797,"Parmi les propositions suivantes, laquelle décrit correctement l'insuffisance rénale chronique ?",8,88
+798,Quelle situation clinique illustre le mieux la dénutrition ?,9,88
+799,Que faut-il retenir concernant l'insuffisance rénale chronique ?,10,88
+800,Quelle affirmation concernant la maladie cœliaque est exacte ?,11,88
+801,Quelle situation clinique illustre le mieux la maladie cœliaque ?,12,88
+802,Quelle situation clinique illustre le mieux la dénutrition ?,13,88
+803,Quelle situation clinique illustre le mieux le diabète de type 2 ?,14,88
+804,"Parmi les propositions suivantes, laquelle décrit correctement la dénutrition ?",15,88
+805,Quelle situation clinique illustre le mieux la composition du lait ?,1,89
+806,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,2,89
+807,Quelle affirmation concernant la réaction de Maillard est exacte ?,3,89
+808,Que faut-il retenir concernant les fibres alimentaires ?,4,89
+809,Que faut-il retenir concernant les fibres alimentaires ?,5,89
+810,Quelle affirmation concernant les allergènes à déclaration obligatoire est exacte ?,6,89
+811,Que faut-il retenir concernant la conservation par le froid ?,7,89
+812,Quelle affirmation concernant la réaction de Maillard est exacte ?,8,89
+813,Quelle situation clinique illustre le mieux le régime sans gluten ?,1,90
+814,Quelle situation clinique illustre le mieux l'alimentation entérale ?,2,90
+815,Que faut-il retenir concernant le régime hypoprotidique ?,3,90
+816,Quelle situation clinique illustre le mieux la prise en charge de l'obésité ?,4,90
+817,Que faut-il retenir concernant l'alimentation entérale ?,5,90
+818,"Parmi les propositions suivantes, laquelle décrit correctement le régime hypoprotidique ?",6,90
+819,Quelle situation clinique illustre le mieux le régime hyposodé ?,7,90
+820,"Parmi les propositions suivantes, laquelle n'est pas inexacte concernant les textures modifiées, sauf exception ?",8,90
