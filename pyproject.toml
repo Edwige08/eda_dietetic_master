@@ -3,14 +3,17 @@ name = "eda-dietetic-master"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
+    "dash>=4.5.1",
     "faker>=40.54.0",
     "matplotlib>=3.11.2",
     "nbformat>=5.11.1",
     "numpy>=2.5.4",
     "pandas>=3.1.1",
     "plotly>=7.1.0",
+    "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
+    "streamlit>=1.67.0",
 ]
 
 [dependency-groups]
